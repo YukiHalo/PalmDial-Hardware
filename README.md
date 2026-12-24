@@ -2,7 +2,7 @@
 
 **一款带力反馈旋钮和触摸屏的无线手柄。**
 
-![黑色缎面下的 PalmDial，侧面露出麦克风孔、按键和防滑纹理](assets/palmdial-concept.png)
+![黑色缎面下的 PalmDial，侧面露出麦克风孔、按键和防滑纹理](assets/palmdial-satin-34527936.png)
 
 *PalmDial v1.0 公开版预告*
 
