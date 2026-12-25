@@ -16,3 +16,7 @@ Thumbs.db
 *.eprj3
 *.epro2
 *.zip
+.agents/skills/arcpilot/
+.arcpilot/
+boards.sqlite3*
+.local/
